@@ -4,6 +4,7 @@ import SearchBar from "./components/SearchBar";
 import Stats from "./components/Stats";
 import WhyChooseUs from "./components/WhyChooseUs";
 import PopularResidences from "./components/PopularResidences";
+import Testimonials from "./components/Testimonials";
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
       <Stats />
       <WhyChooseUs />
       <PopularResidences />
+      <Testimonials />
     </div>
   );
 }
