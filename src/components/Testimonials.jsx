@@ -2,7 +2,7 @@ function Testimonials() {
   const testimonials = [
     {
       id: 1,
-      name: "Sarah Johnson",
+      name: "Han Shibeshi",
       location: "Addis Ababa, Ethiopia",
       image: "https://i.pravatar.cc/150?img=47",
       rating: 5,
@@ -11,7 +11,7 @@ function Testimonials() {
     },
     {
       id: 2,
-      name: "Michael Smith",
+      name: "Yonas Wolelaw",
       location: "Bahir Dar, Ethiopia",
       image: "https://i.pravatar.cc/150?img=12",
       rating: 5,
@@ -20,8 +20,8 @@ function Testimonials() {
     },
     {
       id: 3,
-      name: "Emily Davis",
-      location: "Hawassa, Ethiopia",
+      name: "",
+      location: "Tsion Adamu",
       image: "https://i.pravatar.cc/150?img=44",
       rating: 5,
       review:
